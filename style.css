@@ -1,0 +1,134 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+header{
+    display: flex;
+    background-color: #012D63;
+    height: 93px;
+    justify-content: center;
+   gap: 0px;
+   align-items: center;
+}
+.div1{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+      gap: 90px;
+      color: white;
+      background-color: #012D63;
+}
+.section1{
+    display: flex;
+    align-items: center;
+  justify-content: space-between;
+    background-image: url(img/1\ section.png);
+    height: 858px;
+    
+}
+.div2{
+    color: white;
+    margin-left: 70px;
+}
+.knopka{
+    width: 254px;
+    height: 67px;
+    background-color: #8E32C6;
+    border-radius: 10px
+;
+}
+.section2{
+    background-image: url(/img/Group\ 8\ 1.png);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+   gap:15px;
+    color:white;
+    padding: 40px 20px;
+    height: 500px;
+}
+.section2 > div{
+    display: flex;
+    flex: 0 1 240px;
+    text-align: center;
+     border: 2px solid;
+     padding: 20px 45px;
+     
+}
+.section2 img{
+    width:100%;
+    height: auto;
+    max-width: 300x;
+    display: block;
+    margin:  auto 15px auto;
+}
+.section3{
+    height:500px;
+    background-image: url(/img/section3.png);
+    align-items: center;
+    justify-content: center;
+    color:white;
+    gap:50px;
+    text-align: center;
+    padding: 40px 20px;
+}
+.section4{
+    background-image: url(/img/section4.png);
+    height:500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+    flex-direction: column;
+}
+.section4 input{
+    height: 40px;
+    width: 580px;
+    border-radius: 30px;
+    padding: 5px 30px;
+}
+footer{
+    margin-top: -50px;
+    height: 250px;
+    background: #021635;
+    color:white;
+   
+}
+.contact-grid{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+.questions p, .emails p{
+    margin: 15px 0;
+    font-size: 16px;
+    font-weight: 500;
+}
+.emails{
+    text-align: right;
+}
+.niz{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-top: -50px;
+    font-size: 14px;
+
+}
+.knopka2{
+     width: 230px;
+    height: 50px;
+    background-color: #8E32C6;
+    border-radius: 10px;
+    transition: 0,7s;
+}
+.knopka2:active{
+    background-color: #530e98;
+    transform: scale(0.9);
+}
+.knopka:active{
+    background-color: #530e98;
+    transform: scale(0.9);
+}
+
